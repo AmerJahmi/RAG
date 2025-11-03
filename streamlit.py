@@ -7,7 +7,7 @@ from datetime import datetime
 WEBHOOK_URL = "https://amerjahmi.app.n8n.cloud/webhook/d6d1691e-cbbe-4df9-aa67-c62a0be585d5/chat"
 
 # Hardcoded password
-PASSWORD = "Master"
+PASSWORD = "Master1"
 
 # Custom CSS for iMessage-like styling
 st.markdown("""
@@ -378,3 +378,4 @@ else:
         # Append and display bot response
         st.session_state.messages.append({"role": "assistant", "content": bot_response})
         st.rerun()
+
